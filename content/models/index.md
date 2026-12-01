@@ -8,7 +8,7 @@ Cognitive diagnosis models differ in how they represent learner mastery, connect
 | --- | --- | --- |
 | [NeuralCDM](/news/neuralcdm/) | AAAI 2020 | Neural response modeling |
 | [RCD](/news/rcd/) | SIGIR 2021 | Relation maps |
-| [KaNCD](/news/kancd/) | IEEE TKDE 2022 | Knowledge-aware neural diagnosis |
+| [KaNCD](/news/kancd/) | IEEE TKDE 2023 (early access 2022) | Knowledge-aware neural diagnosis |
 | [KSCD](/news/kscd/) | CIKM 2022 | Knowledge-sensed diagnosis |
 | [ICDM](/news/icdm/) | WWW 2024 | Inductive diagnosis |
 | [ORCDF](/news/orcdf/) | KDD 2024 | Oversmoothing in graph representations |

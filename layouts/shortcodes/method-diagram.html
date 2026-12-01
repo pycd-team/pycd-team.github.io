@@ -1,0 +1,10 @@
+{{- $alt := printf "%s method diagram" .Page.Title -}}
+{{- $filename := printf "%s.png" .Page.File.ContentBaseName -}}
+{{- $diagram := or (.Page.Resources.Get $filename) (.Page.Resources.Get "feature.png") -}}
+{{- with $diagram -}}
+  <figure>
+    <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $alt }}" loading="lazy">
+  </figure>
+{{- else -}}
+  <blockquote><p>Method diagram coming soon.</p></blockquote>
+{{- end -}}

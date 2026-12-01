@@ -52,6 +52,13 @@ enableRobotsTXT = true
   pageRef = "/leaderboard"
   weight = 40
 
+[[menus.main]]
+  name = "GitHub"
+  url = "https://github.com/pycd-team/pycd-team.github.io"
+  weight = 50
+  [menus.main.params]
+    icon = "github"
+
 [[menus.footer]]
   name = "About"
   pageRef = "/about"
