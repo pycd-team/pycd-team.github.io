@@ -3,6 +3,7 @@ title: "ICDM"
 summary: "ICDM focuses on inductive diagnosis."
 weight: 50
 tags: ["model"]
+thumbnail: "icdm.png"
 ---
 
 ICDM focuses on inductive diagnosis. A useful question when evaluating this approach is how it behaves on learners or exercises not seen during training.

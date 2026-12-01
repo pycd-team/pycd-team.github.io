@@ -14,7 +14,7 @@ enableRobotsTXT = true
 [params.homepage]
   layout = "page"
   showRecent = true
-  recentLimit = 5
+  recentLimit = 9
 
 [params.article]
   showAuthor = false

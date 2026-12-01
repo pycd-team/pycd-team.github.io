@@ -3,6 +3,7 @@ title: "ORCDF"
 summary: "ORCDF targets oversmoothing, the tendency for graph representations to become too similar after repeated aggregation."
 weight: 40
 tags: ["model"]
+thumbnail: "orcdf.png"
 ---
 
 ORCDF targets oversmoothing, the tendency for graph representations to become too similar after repeated aggregation.

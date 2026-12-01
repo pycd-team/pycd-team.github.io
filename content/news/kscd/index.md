@@ -3,6 +3,7 @@ title: "KSCD"
 summary: "KSCD centers the role of knowledge concepts in diagnosis."
 weight: 60
 tags: ["model"]
+thumbnail: "kscd.png"
 ---
 
 KSCD centers the role of knowledge concepts in diagnosis. It is a useful comparison when the task involves exercises associated with multiple concepts.

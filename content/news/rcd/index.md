@@ -3,6 +3,7 @@ title: "RCD"
 summary: "RCD uses relation maps to make dependencies among entities explicit."
 weight: 80
 tags: ["model"]
+thumbnail: "rcd.png"
 ---
 
 RCD uses relation maps to make dependencies among entities explicit. It provides a way to study what relational structure contributes beyond individual response records.

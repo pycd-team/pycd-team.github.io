@@ -3,6 +3,7 @@ title: "KAN2CD"
 summary: "KAN2CD explores using Kolmogorov–Arnold networks to make neural cognitive diagnosis more interpretable."
 weight: 20
 tags: ["model"]
+thumbnail: "kan2cd.png"
 ---
 
 KAN2CD explores using Kolmogorov–Arnold networks to make neural cognitive diagnosis more interpretable.

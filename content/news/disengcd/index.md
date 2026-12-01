@@ -3,6 +3,7 @@ title: "DisenGCD"
 summary: "DisenGCD studies how different graph relationships can be represented separately rather than compressed into a single undifferentiated signal."
 weight: 30
 tags: ["model"]
+thumbnail: "disengcd.png"
 ---
 
 DisenGCD studies how different graph relationships can be represented separately rather than compressed into a single undifferentiated signal.

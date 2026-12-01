@@ -17,6 +17,6 @@ hugo server --bind 127.0.0.1 --port 1313
 
 ## Add a model diagram
 
-Place an original or licensed PNG next to the model's `index.md`, named after its folder (for example, `content/news/rcd/rcd.png`). Hugo replaces the method diagram placeholder automatically. If there is no matching PNG, `feature.png` still works and can also serve as Congo's preview thumbnail. Add the figure credit in the article when needed.
+Place an original or licensed PNG next to the model's `index.md`, named after its folder (for example, `content/news/rcd/rcd.png`). Hugo replaces the method diagram placeholder automatically. For new model notes, set `thumbnail` in the front matter to the same filename so the image also appears in Recent and News. The method diagram shortcode still accepts `feature.png` as a fallback. Add the figure credit in the article when needed.
 
 The header GitHub link currently points to this website repository. Change the GitHub menu URL in `hugo.toml` once the toolkit repository is ready to link publicly.

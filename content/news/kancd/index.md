@@ -3,6 +3,7 @@ title: "KaNCD"
 summary: "KaNCD is a knowledge-aware model in the NeuralCD framework."
 weight: 70
 tags: ["model"]
+thumbnail: "kancd.png"
 ---
 
 KaNCD is a knowledge-aware model in the NeuralCD framework. The cited paper covers the broader framework, not only this variant.
