@@ -1,0 +1,57 @@
+baseURL = "https://pycd-team.github.io/"
+title = "pyCD"
+theme = "congo"
+locale = "en"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+
+[params]
+  colorScheme = "sapphire"
+  enableSearch = true
+  mainSections = ["news"]
+  description = "A project hub for cognitive diagnosis in education."
+
+[params.homepage]
+  layout = "page"
+  showRecent = true
+  recentLimit = 5
+
+[params.article]
+  showAuthor = false
+  showDate = false
+  showPagination = false
+
+[params.list]
+  showSummary = true
+  showDate = false
+  groupByYear = false
+
+[taxonomies]
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[[menus.main]]
+  name = "News"
+  pageRef = "/news"
+  weight = 10
+
+[[menus.main]]
+  name = "Models"
+  pageRef = "/models"
+  weight = 20
+
+[[menus.main]]
+  name = "Datasets"
+  pageRef = "/datasets"
+  weight = 30
+
+[[menus.main]]
+  name = "Leaderboard"
+  pageRef = "/leaderboard"
+  weight = 40
+
+[[menus.footer]]
+  name = "About"
+  pageRef = "/about"
