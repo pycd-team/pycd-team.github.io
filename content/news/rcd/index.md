@@ -1,7 +1,9 @@
 ---
 title: "RCD"
 summary: "RCD uses relation maps to make dependencies among entities explicit."
+date: 2026-11-21
 weight: 80
+venue: "SIGIR 2021"
 tags: ["model"]
 thumbnail: "rcd.png"
 ---

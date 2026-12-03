@@ -1,7 +1,9 @@
 ---
 title: "DisenGCD"
 summary: "DisenGCD studies how different graph relationships can be represented separately rather than compressed into a single undifferentiated signal."
+date: 2026-11-27
 weight: 30
+venue: "NeurIPS 2024"
 tags: ["model"]
 thumbnail: "disengcd.png"
 ---

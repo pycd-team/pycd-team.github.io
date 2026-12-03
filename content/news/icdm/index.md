@@ -1,7 +1,9 @@
 ---
 title: "ICDM"
 summary: "ICDM focuses on inductive diagnosis."
+date: 2026-11-25
 weight: 50
+venue: "WWW 2024"
 tags: ["model"]
 thumbnail: "icdm.png"
 ---

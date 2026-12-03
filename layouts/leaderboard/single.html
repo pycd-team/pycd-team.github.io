@@ -1,0 +1,67 @@
+{{- /* Leaderboard page: sortable results table built from data/leaderboard.json
+       (the full-result tables in the pyCD paper appendix, see tools/extract_leaderboard.py). */ -}}
+{{ define "main" }}
+  {{- $lb := hugo.Data.leaderboard -}}
+  {{- $notes := dict -}}
+  {{- range where site.RegularPages "Params.venue" "!=" nil -}}
+    {{- $notes = merge $notes (dict .Title (dict "url" .RelPermalink "venue" .Params.venue)) -}}
+  {{- end -}}
+
+  <article class="cd-wide cd-leaderboard">
+    <header class="cd-wide__header cd-lb__header">
+      <div>
+        <p class="cd-eyebrow">Benchmark results</p>
+        <h1 class="cd-section__title cd-wide__title">{{ .Title }}</h1>
+        {{- with .Params.lead }}<p class="cd-page-lead">{{ . }}</p>{{ end }}
+      </div>
+      {{- with .Params.source }}<p class="cd-lb__source">{{ . }}</p>{{ end }}
+    </header>
+
+    <div class="cd-lb__controls">
+      <div class="cd-toolbar" role="toolbar" aria-label="Leaderboard view">
+        <div class="cd-segmented" role="radiogroup" aria-label="Metric" id="cd-lb-metric">
+          <button type="button" role="radio" aria-checked="true" data-metric="auc">AUC</button>
+          <button type="button" role="radio" aria-checked="false" data-metric="acc">ACC</button>
+          <button type="button" role="radio" aria-checked="false" data-metric="rmse">RMSE</button>
+          <span class="cd-segmented__sep" aria-hidden="true"></span>
+          <button type="button" role="radio" aria-checked="false" data-metric="doa">DOA</button>
+        </div>
+        <label class="cd-check"><input type="checkbox" id="cd-lb-std" /> Show ± std</label>
+      </div>
+      <div class="cd-lb__filters">
+        <label class="cd-lb__search">
+          <span class="cd-sr-only">Search model</span>
+          <input type="search" id="cd-lb-search" placeholder="Search model" autocomplete="off" />
+        </label>
+        <label class="cd-lb__select">
+          <span>Family</span>
+          <select id="cd-lb-family">
+            <option value="">All</option>
+            <option value="Psychometric">Psychometric</option>
+            <option value="Neural">Neural</option>
+            <option value="Graph">Graph-based</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <p class="cd-lb__caption" id="cd-lb-caption" aria-live="polite"></p>
+    <div class="cd-lb__wrap">
+      <table class="cd-lb" id="cd-lb-table">
+        <thead><tr id="cd-lb-head"></tr></thead>
+        <tbody id="cd-lb-body"></tbody>
+      </table>
+    </div>
+    <p class="cd-lb__empty" id="cd-lb-empty" hidden>No model matches this filter.</p>
+    <p class="cd-lb__foot" id="cd-lb-foot"></p>
+    <div class="cd-tooltip" id="cd-tooltip" role="tooltip" hidden></div>
+
+    {{- with .Content }}
+      <section class="cd-section cd-notes prose max-w-full dark:prose-invert">{{ . }}</section>
+    {{- end }}
+  </article>
+
+  <script type="application/json" id="cd-lb-data">{{ dict "datasets" $lb.datasets "models" $lb.models "notes" $notes | jsonify | safeJS }}</script>
+  {{- $js := resources.Get "js/leaderboard.js" | resources.Minify | resources.Fingerprint "sha256" }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

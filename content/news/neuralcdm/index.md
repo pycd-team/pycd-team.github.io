@@ -1,7 +1,9 @@
 ---
 title: "NeuralCDM"
 summary: "NeuralCDM frames response prediction as a neural modeling problem."
+date: 2026-11-20
 weight: 90
+venue: "AAAI 2020"
 tags: ["model"]
 thumbnail: "neuralcdm.png"
 ---

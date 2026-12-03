@@ -1,7 +1,9 @@
 ---
 title: "KaNCD"
 summary: "KaNCD is a knowledge-aware model in the NeuralCD framework."
+date: 2026-11-22
 weight: 70
+venue: "IEEE TKDE 2023"
 tags: ["model"]
 thumbnail: "kancd.png"
 ---

@@ -1,0 +1,123 @@
+# Dataset statistics for the Datasets page.
+# - stats / original: Table 1 of the pyCD benchmark paper ("After Preprocessing" / "Original").
+# - MathCD subsets: Table 1 of the MathCD paper (no "Original" column there).
+# - correct_rate and features: the dataset comparison table of the MathCD paper, with two corrections from the
+#   released files: ASSIST12 and Junyi map each exercise to one concept (no multi_kc), and FrcSub, Math1 and
+#   Math2 ship concept names in qnames.txt (kc_text).
+# Samples for each key live in data/dataset_samples.json (tools/extract_dataset_samples.py).
+
+features:
+  - {key: multi_kc, label: Multi-KC}
+  - {key: timestamp, label: Timestamp}
+  - {key: difficulty, label: Difficulty}
+  - {key: exercise_type, label: Exercise type}
+  - {key: exercise_text, label: Exercise text}
+  - {key: kc_text, label: KC text}
+  - {key: answer_text, label: Answer text}
+  - {key: response_text, label: Response text}
+
+list:
+  - key: frcsub
+    name: FrcSub
+    family: Classic
+    summary: Middle-school learners answering 20 fraction-subtraction items, each tagged with the skills it needs.
+    stats: {interactions: 10720, students: 536, exercises: 20, kcs: 8, avg_kcs: 2.80}
+    original: {interactions: 10720, students: 536, exercises: 20, kcs: 8, avg_kcs: 2.80}
+    correct_rate: 53.40
+    features: [multi_kc, kc_text]
+    sample_note: Each learner's full response vector over all 20 items.
+
+  - key: math1
+    name: Math1
+    family: Classic
+    summary: A high-school mathematics exam; the 15 objective items are scored right or wrong.
+    stats: {interactions: 63135, students: 4209, exercises: 15, kcs: 11, avg_kcs: 3.20}
+    original: {interactions: 63135, students: 4209, exercises: 15, kcs: 11, avg_kcs: 3.20}
+    correct_rate: 55.20
+    features: [multi_kc, kc_text]
+    sample_note: Each learner's full response vector over the 15 objective items.
+
+  - key: math2
+    name: Math2
+    family: Classic
+    summary: A second high-school mathematics exam in the same format as Math1.
+    stats: {interactions: 62576, students: 3911, exercises: 16, kcs: 16, avg_kcs: 3.25}
+    original: {interactions: 62576, students: 3911, exercises: 16, kcs: 16, avg_kcs: 3.25}
+    correct_rate: 48.80
+    features: [multi_kc, kc_text]
+    sample_note: Each learner's full response vector over the 16 objective items.
+
+  - key: assist09
+    name: ASSIST09
+    family: Classic
+    summary: ASSISTments 2009–2010 skill-builder logs from an online mathematics tutoring platform.
+    stats: {interactions: 267423, students: 2493, exercises: 17676, kcs: 123, avg_kcs: 1.19}
+    original: {interactions: 346860, students: 4217, exercises: 26688, kcs: 123, avg_kcs: 1.20}
+    correct_rate: 65.80
+    features: [multi_kc, timestamp, kc_text]
+    sample_note: The learner's first main-problem attempts (scaffolding excluded), in log order.
+
+  - key: assist12
+    name: ASSIST12
+    family: Classic
+    summary: ASSISTments 2012–2013 school-year logs, with one skill per problem and problem types.
+    stats: {interactions: 2527436, students: 20227, exercises: 52695, kcs: 265, avg_kcs: 1.00}
+    original: {interactions: 6123270, students: 46674, exercises: 179999, kcs: 265, avg_kcs: 1.00}
+    correct_rate: 69.70
+    features: [timestamp, exercise_type, kc_text]
+    sample_note: The learner's first main-problem attempts (scaffolding excluded), in time order.
+
+  - key: junyi
+    name: Junyi
+    family: Classic
+    summary: Practice logs from Junyi Academy, an online mathematics platform; preprocessing keeps a dense subset.
+    stats: {interactions: 71951, students: 1778, exercises: 683, kcs: 39, avg_kcs: 1.00}
+    original: {interactions: 25925922, students: 247606, exercises: 27613, kcs: 41, avg_kcs: 1.00}
+    correct_rate: 76.60
+    features: [timestamp, difficulty, kc_text]
+    sample_note: The learner's first attempts, in time order. The raw log has no concept table, so rows show exercises.
+    rows_label: Exercises
+
+  - key: xes3g5m
+    name: XES3G5M
+    family: Classic
+    summary: Third-grade mathematics from TAL Education's online platform, with exercise text and concept routes.
+    stats: {interactions: 5308823, students: 18066, exercises: 7652, kcs: 865, avg_kcs: 1.16}
+    original: {interactions: 5549635, students: 18066, exercises: 7652, kcs: 865, avg_kcs: 1.16}
+    correct_rate: 79.42
+    features: [multi_kc, timestamp, exercise_type, exercise_text, kc_text, answer_text]
+    link: https://github.com/ai4ed/XES3G5M
+    sample_note: Attempts on the learner's four most-practised concepts. Concept names are stored as IDs in the release.
+
+  - key: grade3
+    name: Grade3
+    family: MathCD
+    summary: The only English-language subset, translated from third-grade exercises.
+    tagline: Grade 3 · English
+    stats: {interactions: 24862, students: 534, exercises: 8024, kcs: 843}
+    correct_rate: 71.81
+    features: [multi_kc, timestamp, difficulty, exercise_type, exercise_text, kc_text, answer_text, response_text]
+    link: https://github.com/ai4ed/MathCD
+    sample_note: The learner's first attempts, in time order, with exercise text in the tooltip.
+
+  - key: math50k
+    name: Math50k
+    family: MathCD
+    summary: The largest MathCD subset, covering upper-primary mathematics.
+    tagline: Grades 4–5 · Chinese
+    stats: {interactions: 50936, students: 962, exercises: 20460, kcs: 1483}
+    correct_rate: 66.88
+    features: [multi_kc, timestamp, difficulty, exercise_type, exercise_text, kc_text, answer_text, response_text]
+    link: https://github.com/ai4ed/MathCD
+    sample_note: The learner's first attempts, in time order, with exercise text in the tooltip.
+
+  - key: midmath
+    name: MidMath
+    family: MathCD
+    summary: The only MathCD subset beyond primary school.
+    tagline: Grade 7 · Chinese
+    stats: {interactions: 30414, students: 701, exercises: 17941, kcs: 931}
+    correct_rate: 66.46
+    features: [multi_kc, timestamp, difficulty, exercise_type, exercise_text, kc_text, answer_text, response_text]
+    link: https://github.com/ai4ed/MathCD
+    sample_note: The learner's first attempts, in time order, with exercise text in the tooltip.

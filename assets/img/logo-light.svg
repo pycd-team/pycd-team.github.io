@@ -1,0 +1,1776 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 183.40598 56.080002"
+   width="183.40598"
+   height="56.080002"
+   version="1.1"
+   id="svg123"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs3">
+    <linearGradient
+       id="g"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58">
+      <stop
+         offset="0"
+         stop-color="#4f46e5"
+         id="stop1" />
+      <stop
+         offset=".55"
+         stop-color="#7c3aed"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-color="#ec4899"
+         id="stop3" />
+    </linearGradient>
+    <clipPath
+       id="solid">
+      <rect
+         x="27.5"
+         y="0"
+         width="80"
+         height="64"
+         id="rect3" />
+    </clipPath>
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient124"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient125"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient126"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient127"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient128"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient129"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient130"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient131"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient132"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient133"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient134"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient135"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient136"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient137"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient138"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient139"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient140"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient141"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient142"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient143"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient144"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient145"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient146"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient147"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient148"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient149"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient150"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient151"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient152"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient153"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient154"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient155"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient156"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient157"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient158"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient159"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient160"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient161"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient162"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient163"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient164"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient165"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient166"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient167"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient168"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient169"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient170"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient171"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient172"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient173"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient174"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient175"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient176"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient177"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient178"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient179"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient180"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient181"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient182"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient183"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient184"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient185"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient186"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient187"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient188"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient189"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient190"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient191"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient192"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient193"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient194"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient195"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient196"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient197"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient198"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient199"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient200"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient201"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient202"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient203"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient204"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient205"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient206"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient207"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient208"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient209"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient210"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient211"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient212"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient213"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient214"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient215"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient216"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient217"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient218"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient219"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient220"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient221"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient222"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient223"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient224"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient225"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient226"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient227"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient228"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient229"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient230"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient231"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient232"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient233"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient234"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient235"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient236"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient237"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient238"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient239"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient240"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient241"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient242"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient243"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient244"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+    <linearGradient
+       xlink:href="#g"
+       id="linearGradient245"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="6"
+       x2="68"
+       y2="58" />
+  </defs>
+  <path
+     d="m 16,6 h 24 a 26,26 0 0 1 0,52 H 16 Z"
+     fill="url(#g)"
+     stroke="url(#g)"
+     stroke-width="4"
+     stroke-linejoin="round"
+     clip-path="url(#solid)"
+     id="path3"
+     style="fill:url(#linearGradient124);stroke:url(#linearGradient125)"
+     transform="translate(-4.4500002,-4)" />
+  <g
+     fill="url(#g)"
+     id="g121"
+     style="fill:url(#linearGradient245)"
+     transform="translate(-4.4500002,-4)">
+    <circle
+       cx="6.5999999"
+       cy="7.8000002"
+       r="0.44"
+       id="circle3"
+       style="fill:url(#linearGradient126)" />
+    <circle
+       cx="10.2"
+       cy="7.8000002"
+       r="0.66000003"
+       id="circle4"
+       style="fill:url(#linearGradient127)" />
+    <circle
+       cx="13.8"
+       cy="7.8000002"
+       r="0.94"
+       id="circle5"
+       style="fill:url(#linearGradient128)" />
+    <circle
+       cx="17.4"
+       cy="7.8000002"
+       r="1.26"
+       id="circle6"
+       style="fill:url(#linearGradient129)" />
+    <circle
+       cx="21"
+       cy="7.8000002"
+       r="1.61"
+       id="circle7"
+       style="fill:url(#linearGradient130)" />
+    <circle
+       cx="24.6"
+       cy="7.8000002"
+       r="1.99"
+       id="circle8"
+       style="fill:url(#linearGradient131)" />
+    <circle
+       cx="28.200001"
+       cy="7.8000002"
+       r="2.4000001"
+       id="circle9"
+       style="fill:url(#linearGradient132)" />
+    <circle
+       cx="4.8000002"
+       cy="10.92"
+       r="0.34999999"
+       id="circle10"
+       style="fill:url(#linearGradient133)" />
+    <circle
+       cx="8.3999996"
+       cy="10.92"
+       r="0.54000002"
+       id="circle11"
+       style="fill:url(#linearGradient134)" />
+    <circle
+       cx="12"
+       cy="10.92"
+       r="0.80000001"
+       id="circle12"
+       style="fill:url(#linearGradient135)" />
+    <circle
+       cx="15.6"
+       cy="10.92"
+       r="1.1"
+       id="circle13"
+       style="fill:url(#linearGradient136)" />
+    <circle
+       cx="19.200001"
+       cy="10.92"
+       r="1.4299999"
+       id="circle14"
+       style="fill:url(#linearGradient137)" />
+    <circle
+       cx="22.799999"
+       cy="10.92"
+       r="1.8"
+       id="circle15"
+       style="fill:url(#linearGradient138)" />
+    <circle
+       cx="26.4"
+       cy="10.92"
+       r="2.1900001"
+       id="circle16"
+       style="fill:url(#linearGradient139)" />
+    <circle
+       cx="6.5999999"
+       cy="14.04"
+       r="0.44"
+       id="circle17"
+       style="fill:url(#linearGradient140)" />
+    <circle
+       cx="10.2"
+       cy="14.04"
+       r="0.66000003"
+       id="circle18"
+       style="fill:url(#linearGradient141)" />
+    <circle
+       cx="13.8"
+       cy="14.04"
+       r="0.94"
+       id="circle19"
+       style="fill:url(#linearGradient142)" />
+    <circle
+       cx="17.4"
+       cy="14.04"
+       r="1.26"
+       id="circle20"
+       style="fill:url(#linearGradient143)" />
+    <circle
+       cx="21"
+       cy="14.04"
+       r="1.61"
+       id="circle21"
+       style="fill:url(#linearGradient144)" />
+    <circle
+       cx="24.6"
+       cy="14.04"
+       r="1.99"
+       id="circle22"
+       style="fill:url(#linearGradient145)" />
+    <circle
+       cx="28.200001"
+       cy="14.04"
+       r="2.4000001"
+       id="circle23"
+       style="fill:url(#linearGradient146)" />
+    <circle
+       cx="4.8000002"
+       cy="17.15"
+       r="0.34999999"
+       id="circle24"
+       style="fill:url(#linearGradient147)" />
+    <circle
+       cx="8.3999996"
+       cy="17.15"
+       r="0.54000002"
+       id="circle25"
+       style="fill:url(#linearGradient148)" />
+    <circle
+       cx="12"
+       cy="17.15"
+       r="0.80000001"
+       id="circle26"
+       style="fill:url(#linearGradient149)" />
+    <circle
+       cx="15.6"
+       cy="17.15"
+       r="1.1"
+       id="circle27"
+       style="fill:url(#linearGradient150)" />
+    <circle
+       cx="19.200001"
+       cy="17.15"
+       r="1.4299999"
+       id="circle28"
+       style="fill:url(#linearGradient151)" />
+    <circle
+       cx="22.799999"
+       cy="17.15"
+       r="1.8"
+       id="circle29"
+       style="fill:url(#linearGradient152)" />
+    <circle
+       cx="26.4"
+       cy="17.15"
+       r="2.1900001"
+       id="circle30"
+       style="fill:url(#linearGradient153)" />
+    <circle
+       cx="6.5999999"
+       cy="20.27"
+       r="0.44"
+       id="circle31"
+       style="fill:url(#linearGradient154)" />
+    <circle
+       cx="10.2"
+       cy="20.27"
+       r="0.66000003"
+       id="circle32"
+       style="fill:url(#linearGradient155)" />
+    <circle
+       cx="13.8"
+       cy="20.27"
+       r="0.94"
+       id="circle33"
+       style="fill:url(#linearGradient156)" />
+    <circle
+       cx="17.4"
+       cy="20.27"
+       r="1.26"
+       id="circle34"
+       style="fill:url(#linearGradient157)" />
+    <circle
+       cx="21"
+       cy="20.27"
+       r="1.61"
+       id="circle35"
+       style="fill:url(#linearGradient158)" />
+    <circle
+       cx="24.6"
+       cy="20.27"
+       r="1.99"
+       id="circle36"
+       style="fill:url(#linearGradient159)" />
+    <circle
+       cx="28.200001"
+       cy="20.27"
+       r="2.4000001"
+       id="circle37"
+       style="fill:url(#linearGradient160)" />
+    <circle
+       cx="4.8000002"
+       cy="23.389999"
+       r="0.34999999"
+       id="circle38"
+       style="fill:url(#linearGradient161)" />
+    <circle
+       cx="8.3999996"
+       cy="23.389999"
+       r="0.54000002"
+       id="circle39"
+       style="fill:url(#linearGradient162)" />
+    <circle
+       cx="12"
+       cy="23.389999"
+       r="0.80000001"
+       id="circle40"
+       style="fill:url(#linearGradient163)" />
+    <circle
+       cx="15.6"
+       cy="23.389999"
+       r="1.1"
+       id="circle41"
+       style="fill:url(#linearGradient164)" />
+    <circle
+       cx="19.200001"
+       cy="23.389999"
+       r="1.4299999"
+       id="circle42"
+       style="fill:url(#linearGradient165)" />
+    <circle
+       cx="22.799999"
+       cy="23.389999"
+       r="1.8"
+       id="circle43"
+       style="fill:url(#linearGradient166)" />
+    <circle
+       cx="26.4"
+       cy="23.389999"
+       r="2.1900001"
+       id="circle44"
+       style="fill:url(#linearGradient167)" />
+    <circle
+       cx="6.5999999"
+       cy="26.51"
+       r="0.44"
+       id="circle45"
+       style="fill:url(#linearGradient168)" />
+    <circle
+       cx="10.2"
+       cy="26.51"
+       r="0.66000003"
+       id="circle46"
+       style="fill:url(#linearGradient169)" />
+    <circle
+       cx="13.8"
+       cy="26.51"
+       r="0.94"
+       id="circle47"
+       style="fill:url(#linearGradient170)" />
+    <circle
+       cx="17.4"
+       cy="26.51"
+       r="1.26"
+       id="circle48"
+       style="fill:url(#linearGradient171)" />
+    <circle
+       cx="21"
+       cy="26.51"
+       r="1.61"
+       id="circle49"
+       style="fill:url(#linearGradient172)" />
+    <circle
+       cx="24.6"
+       cy="26.51"
+       r="1.99"
+       id="circle50"
+       style="fill:url(#linearGradient173)" />
+    <circle
+       cx="28.200001"
+       cy="26.51"
+       r="2.4000001"
+       id="circle51"
+       style="fill:url(#linearGradient174)" />
+    <circle
+       cx="4.8000002"
+       cy="29.620001"
+       r="0.34999999"
+       id="circle52"
+       style="fill:url(#linearGradient175)" />
+    <circle
+       cx="8.3999996"
+       cy="29.620001"
+       r="0.54000002"
+       id="circle53"
+       style="fill:url(#linearGradient176)" />
+    <circle
+       cx="12"
+       cy="29.620001"
+       r="0.80000001"
+       id="circle54"
+       style="fill:url(#linearGradient177)" />
+    <circle
+       cx="15.6"
+       cy="29.620001"
+       r="1.1"
+       id="circle55"
+       style="fill:url(#linearGradient178)" />
+    <circle
+       cx="19.200001"
+       cy="29.620001"
+       r="1.4299999"
+       id="circle56"
+       style="fill:url(#linearGradient179)" />
+    <circle
+       cx="22.799999"
+       cy="29.620001"
+       r="1.8"
+       id="circle57"
+       style="fill:url(#linearGradient180)" />
+    <circle
+       cx="26.4"
+       cy="29.620001"
+       r="2.1900001"
+       id="circle58"
+       style="fill:url(#linearGradient181)" />
+    <circle
+       cx="6.5999999"
+       cy="32.740002"
+       r="0.44"
+       id="circle59"
+       style="fill:url(#linearGradient182)" />
+    <circle
+       cx="10.2"
+       cy="32.740002"
+       r="0.66000003"
+       id="circle60"
+       style="fill:url(#linearGradient183)" />
+    <circle
+       cx="13.8"
+       cy="32.740002"
+       r="0.94"
+       id="circle61"
+       style="fill:url(#linearGradient184)" />
+    <circle
+       cx="17.4"
+       cy="32.740002"
+       r="1.26"
+       id="circle62"
+       style="fill:url(#linearGradient185)" />
+    <circle
+       cx="21"
+       cy="32.740002"
+       r="1.61"
+       id="circle63"
+       style="fill:url(#linearGradient186)" />
+    <circle
+       cx="24.6"
+       cy="32.740002"
+       r="1.99"
+       id="circle64"
+       style="fill:url(#linearGradient187)" />
+    <circle
+       cx="28.200001"
+       cy="32.740002"
+       r="2.4000001"
+       id="circle65"
+       style="fill:url(#linearGradient188)" />
+    <circle
+       cx="4.8000002"
+       cy="35.860001"
+       r="0.34999999"
+       id="circle66"
+       style="fill:url(#linearGradient189)" />
+    <circle
+       cx="8.3999996"
+       cy="35.860001"
+       r="0.54000002"
+       id="circle67"
+       style="fill:url(#linearGradient190)" />
+    <circle
+       cx="12"
+       cy="35.860001"
+       r="0.80000001"
+       id="circle68"
+       style="fill:url(#linearGradient191)" />
+    <circle
+       cx="15.6"
+       cy="35.860001"
+       r="1.1"
+       id="circle69"
+       style="fill:url(#linearGradient192)" />
+    <circle
+       cx="19.200001"
+       cy="35.860001"
+       r="1.4299999"
+       id="circle70"
+       style="fill:url(#linearGradient193)" />
+    <circle
+       cx="22.799999"
+       cy="35.860001"
+       r="1.8"
+       id="circle71"
+       style="fill:url(#linearGradient194)" />
+    <circle
+       cx="26.4"
+       cy="35.860001"
+       r="2.1900001"
+       id="circle72"
+       style="fill:url(#linearGradient195)" />
+    <circle
+       cx="6.5999999"
+       cy="38.98"
+       r="0.44"
+       id="circle73"
+       style="fill:url(#linearGradient196)" />
+    <circle
+       cx="10.2"
+       cy="38.98"
+       r="0.66000003"
+       id="circle74"
+       style="fill:url(#linearGradient197)" />
+    <circle
+       cx="13.8"
+       cy="38.98"
+       r="0.94"
+       id="circle75"
+       style="fill:url(#linearGradient198)" />
+    <circle
+       cx="17.4"
+       cy="38.98"
+       r="1.26"
+       id="circle76"
+       style="fill:url(#linearGradient199)" />
+    <circle
+       cx="21"
+       cy="38.98"
+       r="1.61"
+       id="circle77"
+       style="fill:url(#linearGradient200)" />
+    <circle
+       cx="24.6"
+       cy="38.98"
+       r="1.99"
+       id="circle78"
+       style="fill:url(#linearGradient201)" />
+    <circle
+       cx="28.200001"
+       cy="38.98"
+       r="2.4000001"
+       id="circle79"
+       style="fill:url(#linearGradient202)" />
+    <circle
+       cx="4.8000002"
+       cy="42.09"
+       r="0.34999999"
+       id="circle80"
+       style="fill:url(#linearGradient203)" />
+    <circle
+       cx="8.3999996"
+       cy="42.09"
+       r="0.54000002"
+       id="circle81"
+       style="fill:url(#linearGradient204)" />
+    <circle
+       cx="12"
+       cy="42.09"
+       r="0.80000001"
+       id="circle82"
+       style="fill:url(#linearGradient205)" />
+    <circle
+       cx="15.6"
+       cy="42.09"
+       r="1.1"
+       id="circle83"
+       style="fill:url(#linearGradient206)" />
+    <circle
+       cx="19.200001"
+       cy="42.09"
+       r="1.4299999"
+       id="circle84"
+       style="fill:url(#linearGradient207)" />
+    <circle
+       cx="22.799999"
+       cy="42.09"
+       r="1.8"
+       id="circle85"
+       style="fill:url(#linearGradient208)" />
+    <circle
+       cx="26.4"
+       cy="42.09"
+       r="2.1900001"
+       id="circle86"
+       style="fill:url(#linearGradient209)" />
+    <circle
+       cx="6.5999999"
+       cy="45.209999"
+       r="0.44"
+       id="circle87"
+       style="fill:url(#linearGradient210)" />
+    <circle
+       cx="10.2"
+       cy="45.209999"
+       r="0.66000003"
+       id="circle88"
+       style="fill:url(#linearGradient211)" />
+    <circle
+       cx="13.8"
+       cy="45.209999"
+       r="0.94"
+       id="circle89"
+       style="fill:url(#linearGradient212)" />
+    <circle
+       cx="17.4"
+       cy="45.209999"
+       r="1.26"
+       id="circle90"
+       style="fill:url(#linearGradient213)" />
+    <circle
+       cx="21"
+       cy="45.209999"
+       r="1.61"
+       id="circle91"
+       style="fill:url(#linearGradient214)" />
+    <circle
+       cx="24.6"
+       cy="45.209999"
+       r="1.99"
+       id="circle92"
+       style="fill:url(#linearGradient215)" />
+    <circle
+       cx="28.200001"
+       cy="45.209999"
+       r="2.4000001"
+       id="circle93"
+       style="fill:url(#linearGradient216)" />
+    <circle
+       cx="4.8000002"
+       cy="48.330002"
+       r="0.34999999"
+       id="circle94"
+       style="fill:url(#linearGradient217)" />
+    <circle
+       cx="8.3999996"
+       cy="48.330002"
+       r="0.54000002"
+       id="circle95"
+       style="fill:url(#linearGradient218)" />
+    <circle
+       cx="12"
+       cy="48.330002"
+       r="0.80000001"
+       id="circle96"
+       style="fill:url(#linearGradient219)" />
+    <circle
+       cx="15.6"
+       cy="48.330002"
+       r="1.1"
+       id="circle97"
+       style="fill:url(#linearGradient220)" />
+    <circle
+       cx="19.200001"
+       cy="48.330002"
+       r="1.4299999"
+       id="circle98"
+       style="fill:url(#linearGradient221)" />
+    <circle
+       cx="22.799999"
+       cy="48.330002"
+       r="1.8"
+       id="circle99"
+       style="fill:url(#linearGradient222)" />
+    <circle
+       cx="26.4"
+       cy="48.330002"
+       r="2.1900001"
+       id="circle100"
+       style="fill:url(#linearGradient223)" />
+    <circle
+       cx="6.5999999"
+       cy="51.450001"
+       r="0.44"
+       id="circle101"
+       style="fill:url(#linearGradient224)" />
+    <circle
+       cx="10.2"
+       cy="51.450001"
+       r="0.66000003"
+       id="circle102"
+       style="fill:url(#linearGradient225)" />
+    <circle
+       cx="13.8"
+       cy="51.450001"
+       r="0.94"
+       id="circle103"
+       style="fill:url(#linearGradient226)" />
+    <circle
+       cx="17.4"
+       cy="51.450001"
+       r="1.26"
+       id="circle104"
+       style="fill:url(#linearGradient227)" />
+    <circle
+       cx="21"
+       cy="51.450001"
+       r="1.61"
+       id="circle105"
+       style="fill:url(#linearGradient228)" />
+    <circle
+       cx="24.6"
+       cy="51.450001"
+       r="1.99"
+       id="circle106"
+       style="fill:url(#linearGradient229)" />
+    <circle
+       cx="28.200001"
+       cy="51.450001"
+       r="2.4000001"
+       id="circle107"
+       style="fill:url(#linearGradient230)" />
+    <circle
+       cx="4.8000002"
+       cy="54.57"
+       r="0.34999999"
+       id="circle108"
+       style="fill:url(#linearGradient231)" />
+    <circle
+       cx="8.3999996"
+       cy="54.57"
+       r="0.54000002"
+       id="circle109"
+       style="fill:url(#linearGradient232)" />
+    <circle
+       cx="12"
+       cy="54.57"
+       r="0.80000001"
+       id="circle110"
+       style="fill:url(#linearGradient233)" />
+    <circle
+       cx="15.6"
+       cy="54.57"
+       r="1.1"
+       id="circle111"
+       style="fill:url(#linearGradient234)" />
+    <circle
+       cx="19.200001"
+       cy="54.57"
+       r="1.4299999"
+       id="circle112"
+       style="fill:url(#linearGradient235)" />
+    <circle
+       cx="22.799999"
+       cy="54.57"
+       r="1.8"
+       id="circle113"
+       style="fill:url(#linearGradient236)" />
+    <circle
+       cx="26.4"
+       cy="54.57"
+       r="2.1900001"
+       id="circle114"
+       style="fill:url(#linearGradient237)" />
+    <circle
+       cx="6.5999999"
+       cy="57.68"
+       r="0.44"
+       id="circle115"
+       style="fill:url(#linearGradient238)" />
+    <circle
+       cx="10.2"
+       cy="57.68"
+       r="0.66000003"
+       id="circle116"
+       style="fill:url(#linearGradient239)" />
+    <circle
+       cx="13.8"
+       cy="57.68"
+       r="0.94"
+       id="circle117"
+       style="fill:url(#linearGradient240)" />
+    <circle
+       cx="17.4"
+       cy="57.68"
+       r="1.26"
+       id="circle118"
+       style="fill:url(#linearGradient241)" />
+    <circle
+       cx="21"
+       cy="57.68"
+       r="1.61"
+       id="circle119"
+       style="fill:url(#linearGradient242)" />
+    <circle
+       cx="24.6"
+       cy="57.68"
+       r="1.99"
+       id="circle120"
+       style="fill:url(#linearGradient243)" />
+    <circle
+       cx="28.200001"
+       cy="57.68"
+       r="2.4000001"
+       id="circle121"
+       style="fill:url(#linearGradient244)" />
+  </g>
+  <path
+     d="m 44.05,18 a 13,13 0 1 0 0,20"
+     fill="none"
+     stroke="#ffffff"
+     stroke-width="6.5"
+     stroke-linecap="round"
+     id="path121" />
+  <circle
+     cx="44.549999"
+     cy="28"
+     r="4.1999998"
+     fill="#ffffff"
+     id="circle122" />
+  <g
+     id="text123"
+     style="font-size:42px;font-family:'Avenir Next';letter-spacing:0"
+     aria-label="pyCD"
+     transform="translate(-4.4500002,-4)">
+    <path
+       style="font-weight:500;fill:#64748b"
+       d="M 87.35,56.08 H 83.402 V 26.092 h 3.864 V 29.2 h 0.126 q 0.966,-1.596 2.814,-2.604 1.89,-1.05 4.368,-1.05 2.226,0 4.032,0.798 1.848,0.798 3.15,2.226 1.344,1.428 2.058,3.36 0.714,1.89 0.714,4.074 0,2.184 -0.714,4.116 -0.714,1.932 -2.016,3.36 -1.302,1.428 -3.15,2.268 -1.848,0.798 -4.158,0.798 -2.142,0 -4.032,-0.924 -1.89,-0.924 -2.982,-2.604 H 87.35 Z m 13.104,-20.076 q 0,-1.386 -0.42,-2.688 -0.42,-1.302 -1.26,-2.31 -0.84,-1.008 -2.1,-1.596 -1.218,-0.588 -2.856,-0.588 -1.512,0 -2.772,0.588 -1.218,0.588 -2.1,1.596 -0.882,1.008 -1.386,2.31 -0.462,1.302 -0.462,2.73 0,1.428 0.462,2.73 0.504,1.302 1.386,2.31 0.882,0.966 2.1,1.554 1.26,0.588 2.772,0.588 1.638,0 2.856,-0.588 1.26,-0.63 2.1,-1.638 0.84,-1.008 1.26,-2.31 0.42,-1.302 0.42,-2.688 z m 17.13603,5.712 h 0.084 l 5.502,-15.624 h 4.2 l -9.66,24.612 q -0.504,1.26 -1.092,2.226 -0.588,1.008 -1.386,1.68 -0.798,0.714 -1.89,1.092 -1.05,0.378 -2.52,0.378 -0.63,0 -1.302,-0.084 -0.63,-0.042 -1.302,-0.21 l 0.378,-3.486 q 1.008,0.336 1.974,0.336 1.554,0 2.31,-0.882 0.756,-0.84 1.386,-2.436 l 1.26,-3.318 -8.526,-19.908 h 4.41 z"
+       id="path123" />
+    <path
+       style="font-weight:700;fill:#0f172a"
+       d="m 157.02802,41.884 q -1.974,2.268 -4.872,3.612 -2.898,1.302 -6.678,1.302 -3.444,0 -6.384,-1.134 -2.898,-1.134 -5.04,-3.192 -2.142,-2.1 -3.36,-4.998 -1.218,-2.898 -1.218,-6.384 0,-3.57 1.218,-6.468 1.26,-2.898 3.444,-4.914 2.184,-2.058 5.124,-3.15 2.94,-1.092 6.342,-1.092 3.15,0 6.174,1.134 3.066,1.092 4.956,3.234 l -4.872,4.872 q -1.008,-1.386 -2.646,-2.058 -1.638,-0.672 -3.36,-0.672 -1.89,0 -3.486,0.714 -1.554,0.672 -2.688,1.89 -1.134,1.218 -1.764,2.898 -0.63,1.638 -0.63,3.612 0,2.016 0.63,3.696 0.63,1.68 1.722,2.898 1.134,1.176 2.688,1.848 1.554,0.672 3.402,0.672 2.142,0 3.738,-0.84 1.596,-0.84 2.562,-2.184 z m 30.82796,-10.836 q 0,3.906 -1.47,6.762 -1.428,2.814 -3.822,4.662 -2.352,1.806 -5.334,2.688 -2.982,0.84 -6.048,0.84 h -11.088 V 16.264 h 10.752 q 3.15,0 6.216,0.756 3.066,0.714 5.46,2.436 2.394,1.68 3.864,4.536 1.47,2.856 1.47,7.056 z m -7.476,0 q 0,-2.52 -0.84,-4.158 -0.798,-1.68 -2.184,-2.646 -1.344,-1.008 -3.108,-1.428 -1.722,-0.42 -3.57,-0.42 h -3.57 v 17.388 h 3.402 q 1.932,0 3.696,-0.42 1.806,-0.462 3.15,-1.47 1.386,-1.008 2.184,-2.688 0.84,-1.68 0.84,-4.158 z"
+       id="path124" />
+  </g>
+</svg>

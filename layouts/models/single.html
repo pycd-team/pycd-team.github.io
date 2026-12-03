@@ -1,0 +1,12 @@
+{{- /* Models page: full-width layout so the model card grid is not squeezed into the prose column. */ -}}
+{{ define "main" }}
+  <article class="cd-wide">
+    <header class="cd-wide__header">
+      <p class="cd-eyebrow">Model zoo</p>
+      <h1 class="cd-section__title cd-wide__title">{{ .Title | emojify }}</h1>
+    </header>
+    <section class="prose max-w-full dark:prose-invert">
+      {{ .Content | emojify }}
+    </section>
+  </article>
+{{ end }}

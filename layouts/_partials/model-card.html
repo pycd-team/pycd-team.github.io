@@ -1,0 +1,18 @@
+{{- /* Card for one model note. Context: the model's page. */ -}}
+{{- $thumb := "" -}}
+{{- with .Params.thumbnail }}{{ $thumb = $.Resources.Get . }}{{ end -}}
+<a class="cd-model" href="{{ .RelPermalink }}">
+  <div class="cd-model__media{{ if not $thumb }} cd-model__media--empty{{ end }}">
+    {{- with $thumb }}
+      {{- $img := .Fit "720x450 webp" }}
+      <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Title }} method diagram" loading="lazy" />
+    {{- else }}
+      <span class="cd-model__initial">{{ .Title }}</span>
+    {{- end }}
+  </div>
+  <div class="cd-model__body">
+    {{- with .Params.venue }}<span class="cd-badge">{{ . }}</span>{{ end }}
+    <h3 class="cd-model__title">{{ .Title }}</h3>
+    {{- with .Summary }}<p class="cd-model__summary">{{ . | plainify }}</p>{{ end }}
+  </div>
+</a>

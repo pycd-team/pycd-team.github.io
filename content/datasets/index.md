@@ -1,7 +1,8 @@
 ---
 title: Datasets
+lead: Ten cognitive diagnosis datasets — seven classic benchmarks and three MathCD subsets with full semantic text. Counts are after preprocessing unless marked Original.
 ---
 
-A cognitive diagnosis dataset typically pairs learner–exercise responses with a mapping from exercises to knowledge concepts. That mapping determines what the model can report about concept-level mastery.
+## Sources
 
-A reproducible dataset entry should identify its source and license, the preprocessing and split rules, and the counts of learners, exercises, concepts, and interactions **after** preprocessing. Dataset downloads and statistics will be listed once verified.
+The classic datasets follow Table 1 of the pyCD benchmark paper, which reports each one before and after preprocessing. The MathCD subsets follow Table 1 of the MathCD paper, which also supplies every correct rate and the field comparison. Two fields follow the released files instead: ASSIST12 and Junyi tag each exercise with a single concept, and FrcSub, Math1 and Math2 include concept names.

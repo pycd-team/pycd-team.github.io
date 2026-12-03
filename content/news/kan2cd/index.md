@@ -1,7 +1,9 @@
 ---
 title: "KAN2CD"
 summary: "KAN2CD explores using Kolmogorov–Arnold networks to make neural cognitive diagnosis more interpretable."
+date: 2026-11-29
 weight: 20
+venue: "IJCAI 2025"
 tags: ["model"]
 thumbnail: "kan2cd.png"
 ---

@@ -1,0 +1,163 @@
+{{- /* Datasets page: overview, comparison chart, dataset cards and an interactive sample explorer.
+       Data: data/datasets.yaml (statistics) and data/dataset_samples.json (two learners per dataset). */ -}}
+{{ define "main" }}
+  {{- $ds := hugo.Data.datasets -}}
+  {{- $samples := hugo.Data.dataset_samples -}}
+  {{- $students := 0 }}{{ $inter := 0 -}}
+  {{- range $ds.list }}{{ $students = add $students .stats.students }}{{ $inter = add $inter .stats.interactions }}{{ end -}}
+  {{- $featureLabels := dict -}}
+  {{- range $ds.features }}{{ $featureLabels = merge $featureLabels (dict .key .label) }}{{ end -}}
+
+  <article class="cd-wide cd-datasets">
+    <header class="cd-wide__header">
+      <p class="cd-eyebrow">Benchmark data</p>
+      <h1 class="cd-section__title cd-wide__title">{{ .Title }}</h1>
+      {{- with .Params.lead }}<p class="cd-page-lead">{{ . }}</p>{{ end }}
+    </header>
+
+    <section class="cd-stats" aria-label="Datasets at a glance">
+      <div class="cd-stat"><span class="cd-stat__value">{{ len $ds.list }}</span><span class="cd-stat__label">datasets</span></div>
+      <div class="cd-stat"><span class="cd-stat__value">{{ lang.FormatNumber 0 $students }}</span><span class="cd-stat__label">learners</span></div>
+      <div class="cd-stat"><span class="cd-stat__value">{{ printf "%.1fM" (div (float $inter) 1000000) }}</span><span class="cd-stat__label">interactions</span></div>
+    </section>
+
+    {{/* ---------- comparison chart ---------- */}}
+    <section class="cd-section cd-compare" id="compare">
+      <div class="cd-section__head">
+        <div>
+          <p class="cd-eyebrow">Compare</p>
+          <h2 class="cd-section__title">Datasets side by side</h2>
+        </div>
+      </div>
+      <div class="cd-toolbar" role="toolbar" aria-label="Chart options">
+        <div class="cd-segmented" role="radiogroup" aria-label="Metric">
+          <button type="button" role="radio" aria-checked="true" data-metric="interactions">Interactions</button>
+          <button type="button" role="radio" aria-checked="false" data-metric="students">Learners</button>
+          <button type="button" role="radio" aria-checked="false" data-metric="exercises">Exercises</button>
+          <button type="button" role="radio" aria-checked="false" data-metric="kcs">KCs</button>
+          <button type="button" role="radio" aria-checked="false" data-metric="correct_rate">Correct rate</button>
+        </div>
+        <label class="cd-check"><input type="checkbox" id="cd-log" checked /> Log scale</label>
+        <button type="button" class="cd-textbtn" id="cd-compare-table-toggle" aria-expanded="false">Show table</button>
+      </div>
+      <div class="cd-chart-card">
+        <p class="cd-chart-caption" id="cd-compare-caption">Interactions after preprocessing · log scale</p>
+        <div class="cd-bars" id="cd-bars" role="list"></div>
+      </div>
+      <div class="cd-table-wrap" id="cd-compare-table" hidden>
+        <table class="cd-table">
+          <thead><tr><th>Dataset</th><th>Learners</th><th>Exercises</th><th>KCs</th><th>Interactions</th><th>Correct rate</th><th>Avg KCs / exercise</th></tr></thead>
+          <tbody>
+            {{- range $ds.list }}
+              <tr>
+                <th scope="row">{{ .name }}</th>
+                <td>{{ lang.FormatNumber 0 .stats.students }}</td>
+                <td>{{ lang.FormatNumber 0 .stats.exercises }}</td>
+                <td>{{ lang.FormatNumber 0 .stats.kcs }}</td>
+                <td>{{ lang.FormatNumber 0 .stats.interactions }}</td>
+                <td>{{ printf "%.1f%%" .correct_rate }}</td>
+                <td>{{ with .stats.avg_kcs }}{{ printf "%.2f" . }}{{ else }}—{{ end }}</td>
+              </tr>
+            {{- end }}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {{/* ---------- dataset cards ---------- */}}
+    <section class="cd-section" id="catalog">
+      <div class="cd-section__head">
+        <div>
+          <p class="cd-eyebrow">Catalog</p>
+          <h2 class="cd-section__title">What each dataset records</h2>
+        </div>
+      </div>
+      <div class="cd-ds-grid">
+        {{- range $ds.list }}
+          <article class="cd-ds{{ if eq .family "MathCD" }} cd-ds--mathcd{{ end }}">
+            <div class="cd-ds__top">
+              <span class="cd-badge">{{ .family }}</span>
+              {{- with .tagline }}<span class="cd-ds__tagline">{{ . }}</span>{{ end }}
+            </div>
+            <h3 class="cd-ds__name">{{ .name }}</h3>
+            <p class="cd-ds__summary">{{ .summary }}</p>
+            <dl class="cd-ds__nums">
+              <div><dt>Learners</dt><dd>{{ lang.FormatNumber 0 .stats.students }}</dd></div>
+              <div><dt>Exercises</dt><dd>{{ lang.FormatNumber 0 .stats.exercises }}</dd></div>
+              <div><dt>KCs</dt><dd>{{ lang.FormatNumber 0 .stats.kcs }}</dd></div>
+              <div><dt>Interactions</dt><dd>{{ lang.FormatNumber 0 .stats.interactions }}</dd></div>
+            </dl>
+            <div class="cd-meter" role="img" aria-label="Correct rate {{ printf "%.1f" .correct_rate }} percent">
+              <div class="cd-meter__head"><span>Correct rate</span><strong>{{ printf "%.1f%%" .correct_rate }}</strong></div>
+              <div class="cd-meter__track"><div class="cd-meter__fill" style="width: {{ .correct_rate }}%"></div></div>
+            </div>
+            <ul class="cd-chips" aria-label="Available fields">
+              {{- range .features }}<li>{{ index $featureLabels . }}</li>{{ end }}
+            </ul>
+            <button type="button" class="cd-ds__explore" data-explore="{{ .key }}">View 2 learner samples <span aria-hidden="true">&rarr;</span></button>
+          </article>
+        {{- end }}
+      </div>
+    </section>
+
+    {{/* ---------- sample explorer ---------- */}}
+    <section class="cd-section cd-explorer" id="explorer">
+      <div class="cd-section__head">
+        <div>
+          <p class="cd-eyebrow">Explore</p>
+          <h2 class="cd-section__title">Two real learners per dataset</h2>
+        </div>
+      </div>
+      <p class="cd-explorer__intro">Learner A is the stronger of the two, learner B the weaker; identifiers are removed. Columns are attempts in order and rows are the concepts each attempt involves. The bars on the right show the learner's observed accuracy per concept, not a model estimate. Hover or focus an attempt for its details.</p>
+      <div class="cd-tabs" role="tablist" aria-label="Dataset" id="cd-ds-tabs">
+        {{- range $i, $d := $ds.list }}
+          <button type="button" role="tab" id="cd-tab-{{ .key }}" data-key="{{ .key }}" aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}" tabindex="{{ if eq $i 0 }}0{{ else }}-1{{ end }}">{{ .name }}</button>
+        {{- end }}
+      </div>
+      <div class="cd-explorer__panel" role="tabpanel" id="cd-explorer-panel" aria-live="polite">
+        <div class="cd-explorer__meta">
+          <div class="cd-explorer__title">
+            <p class="cd-eyebrow" id="cd-ex-tagline"></p>
+            <h3 id="cd-ex-name"></h3>
+            <a id="cd-ex-link" class="cd-link" target="_blank" rel="noopener" hidden>Dataset repository <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <div class="cd-explorer__stats">
+            <div class="cd-segmented cd-segmented--sm" role="radiogroup" aria-label="Statistics version" id="cd-ex-version">
+              <button type="button" role="radio" aria-checked="true" data-version="stats">After preprocessing</button>
+              <button type="button" role="radio" aria-checked="false" data-version="original">Original</button>
+            </div>
+            <dl class="cd-ds__nums cd-ds__nums--wide" id="cd-ex-nums"></dl>
+          </div>
+        </div>
+
+        <div class="cd-sample">
+          <div class="cd-sample__bar">
+            <div class="cd-segmented cd-segmented--sm" role="radiogroup" aria-label="Learner" id="cd-ex-learner">
+              <button type="button" role="radio" aria-checked="true" data-learner="0">Learner A</button>
+              <button type="button" role="radio" aria-checked="false" data-learner="1">Learner B</button>
+            </div>
+            <p class="cd-sample__score" id="cd-ex-score"></p>
+            <div class="cd-legend" aria-hidden="true">
+              <span><i class="cd-key cd-key--ok">✓</i> Correct</span>
+              <span><i class="cd-key cd-key--bad">✗</i> Incorrect</span>
+              <span><i class="cd-key cd-key--kc"></i> Concept involved</span>
+            </div>
+            <button type="button" class="cd-textbtn" id="cd-ex-table-toggle" aria-expanded="false">Show table</button>
+          </div>
+          <p class="cd-sample__note" id="cd-ex-note"></p>
+          <div class="cd-matrix-wrap"><div class="cd-matrix" id="cd-ex-matrix"></div></div>
+          <div class="cd-table-wrap" id="cd-ex-table" hidden></div>
+        </div>
+      </div>
+      <div class="cd-tooltip" id="cd-tooltip" role="tooltip" hidden></div>
+    </section>
+
+    {{- with .Content }}
+      <section class="cd-section cd-notes prose max-w-full dark:prose-invert">{{ . }}</section>
+    {{- end }}
+  </article>
+
+  <script type="application/json" id="cd-datasets-data">{{ dict "features" $ds.features "list" $ds.list "samples" $samples | jsonify | safeJS }}</script>
+  {{- $js := resources.Get "js/datasets.js" | resources.Minify | resources.Fingerprint "sha256" }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

@@ -1,0 +1,68 @@
+{{- $models := where (where site.RegularPages "Section" "news") "Params.venue" "ne" nil -}}
+{{- $years := slice -}}
+{{- $venues := slice -}}
+{{- range $models -}}
+  {{- $parts := split .Params.venue " " -}}
+  {{- $years = $years | append (int (index $parts (sub (len $parts) 1))) -}}
+  {{- $venues = $venues | append (delimit (first (sub (len $parts) 1) $parts) " ") -}}
+{{- end -}}
+{{- $years = sort $years -}}
+{{- $github := "" -}}
+{{- range site.Menus.main }}{{ if eq .Name "GitHub" }}{{ $github = .URL }}{{ end }}{{ end -}}
+{{- $hero := .Params.hero -}}
+
+<section class="cd-hero">
+  <div class="cd-hero__text">
+    {{- with $hero.eyebrow }}<p class="cd-eyebrow">{{ . }}</p>{{ end }}
+    <h1 class="cd-hero__title">
+      {{- with $hero.lead }}{{ . }} {{ end -}}
+      <span class="cd-gradient-text">{{ $hero.accent | default .Title }}</span>
+    </h1>
+    <div class="cd-hero__lead">{{ .Content }}</div>
+    <div class="cd-actions">
+      <a class="cd-btn cd-btn--primary" href="{{ "models/" | relLangURL }}">Explore models <span aria-hidden="true">&rarr;</span></a>
+      {{- with $github }}
+        <a class="cd-btn cd-btn--ghost" href="{{ . }}" target="_blank" rel="noopener">{{ partial "icon.html" "github" }} GitHub</a>
+      {{- end }}
+    </div>
+  </div>
+  <div class="cd-hero__art" aria-hidden="true">
+    {{- with resources.Get "img/mark.svg" }}{{ .Content | safeHTML }}{{ end -}}
+  </div>
+</section>
+
+{{- if $models }}
+  <section class="cd-stats" aria-label="Project at a glance">
+    <div class="cd-stat"><span class="cd-stat__value">{{ len $models }}</span><span class="cd-stat__label">models covered</span></div>
+    <div class="cd-stat"><span class="cd-stat__value">{{ len (uniq $venues) }}</span><span class="cd-stat__label">publication venues</span></div>
+    <div class="cd-stat"><span class="cd-stat__value">{{ index $years 0 }}&ndash;{{ index $years (sub (len $years) 1) }}</span><span class="cd-stat__label">research span</span></div>
+  </section>
+{{- end }}
+
+{{- with .Params.features }}
+  <section class="cd-features">
+    {{- range . }}
+      <a class="cd-feature" href="{{ .link | relLangURL }}">
+        <span class="cd-feature__icon">{{ partial "cd-icon.html" .icon }}</span>
+        <h2 class="cd-feature__title">{{ .title }}</h2>
+        <p class="cd-feature__text">{{ .text }}</p>
+        <span class="cd-feature__more">{{ .cta | default "Learn more" }} <span aria-hidden="true">&rarr;</span></span>
+      </a>
+    {{- end }}
+  </section>
+{{- end }}
+
+{{- if $models }}
+  <section class="cd-section">
+    <div class="cd-section__head">
+      <div>
+        <p class="cd-eyebrow">Model zoo</p>
+        <h2 class="cd-section__title">Latest cognitive diagnosis models</h2>
+      </div>
+      <a class="cd-link" href="{{ "models/" | relLangURL }}">View all {{ len $models }} models <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <div class="cd-model-grid">
+      {{- range first 6 $models.ByWeight }}{{ partial "model-card.html" . }}{{ end }}
+    </div>
+  </section>
+{{- end }}

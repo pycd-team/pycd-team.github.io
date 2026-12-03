@@ -1,7 +1,9 @@
 ---
 title: "RMCD"
 summary: "RMCD combines relation-aware graph learning with a mixture-of-experts predictor."
+date: 2026-11-30
 weight: 10
+venue: "IJCAI 2026"
 tags: ["model"]
 thumbnail: "rmcd.png"
 ---

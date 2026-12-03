@@ -1,7 +1,9 @@
 ---
 title: "ORCDF"
 summary: "ORCDF targets oversmoothing, the tendency for graph representations to become too similar after repeated aggregation."
+date: 2026-11-26
 weight: 40
+venue: "KDD 2024"
 tags: ["model"]
 thumbnail: "orcdf.png"
 ---

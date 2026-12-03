@@ -1,7 +1,9 @@
 ---
 title: "KSCD"
 summary: "KSCD centers the role of knowledge concepts in diagnosis."
+date: 2026-11-24
 weight: 60
+venue: "CIKM 2022"
 tags: ["model"]
 thumbnail: "kscd.png"
 ---
