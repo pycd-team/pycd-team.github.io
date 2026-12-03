@@ -4,6 +4,16 @@ hero:
   eyebrow: Cognitive diagnosis · Educational data
   lead: A Python library for
   accent: cognitive diagnosis models
+pillars:
+  - title: Easy to Use
+    icon: easy
+    text: Every model reads the same response logs and Q-matrix and trains through one PyTorch pipeline.
+  - title: Design for Research
+    icon: research
+    text: Shared splits, tuning and early stopping, with prediction and diagnosis scored side by side.
+  - title: Keep Updating
+    icon: updating
+    text: New models and datasets join as they are published, from NeuralCDM (2020) to RMCD (2026).
 features:
   - title: Models
     icon: models

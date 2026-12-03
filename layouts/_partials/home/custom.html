@@ -1,9 +1,4 @@
 {{- $models := where (where site.RegularPages "Section" "news") "Params.venue" "ne" nil -}}
-{{- $venues := slice -}}
-{{- range $models -}}
-  {{- $parts := split .Params.venue " " -}}
-  {{- $venues = $venues | append (delimit (first (sub (len $parts) 1) $parts) " ") -}}
-{{- end -}}
 {{- $github := "" -}}
 {{- range site.Menus.main }}{{ if eq .Name "GitHub" }}{{ $github = .URL }}{{ end }}{{ end -}}
 {{- $hero := .Params.hero -}}
@@ -28,15 +23,14 @@
   </div>
 </section>
 
-{{- if $models }}
-  <section class="cd-stats" aria-label="Project at a glance">
-    <div class="cd-stat"><span class="cd-stat__value">{{ len hugo.Data.leaderboard.models }}</span><span class="cd-stat__label">models benchmarked</span></div>
-    <div class="cd-stat"><span class="cd-stat__value">{{ len (uniq $venues) }}</span><span class="cd-stat__label">publication venues</span></div>
-    {{- with site.GetPage "news/pycd-neurips2026" }}
-      <a class="cd-stat cd-stat--link" href="{{ .RelPermalink }}">
-        <span class="cd-stat__value cd-gradient-text">NeurIPS 2026</span>
-        <span class="cd-stat__label">pyCD paper <span aria-hidden="true">&rarr;</span></span>
-      </a>
+{{- with .Params.pillars }}
+  <section class="cd-pillars" aria-label="Why pyCD">
+    {{- range . }}
+      <div class="cd-pillar">
+        <span class="cd-pillar__icon">{{ partial "cd-icon.html" .icon }}</span>
+        <h2 class="cd-pillar__title">{{ .title }}</h2>
+        <p class="cd-pillar__text">{{ .text }}</p>
+      </div>
     {{- end }}
   </section>
 {{- end }}
