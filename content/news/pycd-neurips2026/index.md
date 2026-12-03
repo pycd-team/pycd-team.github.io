@@ -4,6 +4,7 @@ summary: "Our benchmark paper, pyCD: A Unified Benchmark for Reliable Evaluation
 date: 2026-12-02
 weight: 1
 tags: ["paper"]
+thumbnail: "pycd-thumb.png"
 ---
 
 Our benchmark paper, **pyCD: A Unified Benchmark for Reliable Evaluation of Cognitive Diagnosis Models**, will be presented as a poster at NeurIPS 2026.
@@ -11,6 +12,8 @@ Our benchmark paper, **pyCD: A Unified Benchmark for Reliable Evaluation of Cogn
 **Authors:** Youheng Bai, Xueyi Li, Tengteng Cheng, Mingliang Hou, Teng Guo, Jiaqi Zheng, Zitao Liu
 
 **Poster:** [NeurIPS 2026 virtual site](https://neurips.cc/virtual/2026/poster/139115)
+
+![The pyCD pipeline: a Q-matrix and response logs go into psychometric, neural or graph-based cognitive diagnosis models, whose mastery estimates are scored by AUC and DOA](pycd.png "Overview of pyCD: inputs, model families, and mastery evaluation with AUC and DOA.")
 
 ## What the paper does
 

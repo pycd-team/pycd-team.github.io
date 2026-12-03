@@ -4,6 +4,7 @@ summary: "Our dataset paper, MathCD: A Benchmark Dataset for Cognitive Diagnosis
 date: 2026-12-01
 weight: 2
 tags: ["paper"]
+thumbnail: "mathcd-thumb.png"
 ---
 
 Our dataset paper, **MathCD: A Benchmark Dataset for Cognitive Diagnosis with Semantic Information**, will be presented as a poster at NeurIPS 2026.
@@ -11,6 +12,8 @@ Our dataset paper, **MathCD: A Benchmark Dataset for Cognitive Diagnosis with Se
 **Authors:** Xueyi Li, Youheng Bai, Tengteng Cheng, Mingliang Hou, Teng Guo, Jiaqi Zheng, Yongdong Wu, Zitao Liu
 
 **Poster:** [NeurIPS 2026 virtual site](https://neurips.cc/virtual/2026/loc/sydney/poster/139318) · **Data:** [github.com/ai4ed/MathCD](https://github.com/ai4ed/MathCD)
+
+![The cognitive diagnosis task: exercises tagged with knowledge concepts, a learner's responses, a diagnosis model, and a mastery report over concepts K1 to K5](mathcd.png "The cognitive diagnosis task, from exercises and responses to a diagnostic report.")
 
 ## What the dataset adds
 
