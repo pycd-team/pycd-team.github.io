@@ -10,12 +10,24 @@ thumbnail: "orcdf.png"
 
 ORCDF targets oversmoothing, the tendency for graph representations to become too similar after repeated aggregation.
 
-## Abstract summary
+## Abstract
 
-ORCDF addresses a failure mode in which estimated mastery profiles look too similar across learners. It treats correct and incorrect responses as different edge types in a graph, so correctness shapes the representations as well as supplying the training labels. The resulting response-aware embeddings can be used as inputs to existing cognitive diagnosis models.
+Cognitive diagnosis models (CDMs) are designed to learn students' mastery levels using their response logs. CDMs play a fundamental role in online education systems since they significantly influence downstream applications such as teachers' guidance and computerized adaptive testing. Despite the success achieved by existing CDMs, we find that they suffer from a thorny issue that the learned students' mastery levels are too similar. This issue, which we refer to as oversmoothing, could diminish the CDMs' effectiveness in downstream tasks. CDMs comprise two core parts: learning students' mastery levels and assessing mastery levels by fitting the response logs. This paper contends that the oversmoothing issue arises from that existing CDMs seldom utilize response signals on exercises in the learning part but only use them as labels in the assessing part. To this end, this paper proposes an oversmoothing-resistant cognitive diagnosis framework (ORCDF) to enhance existing CDMs by utilizing response signals in the learning part. Specifically, ORCDF introduces a novel response graph to inherently incorporate response signals as types of edges. Then, ORCDF designs a tailored response-aware graph convolution network (RGC) that effectively captures the crucial response signals within the response graph. Via ORCDF, existing CDMs are enhanced by replacing the input embeddings with the outcome of RGC, allowing for the consideration of response signals on exercises in the learning part. Extensive experiments on real-world datasets show that ORCDF not only helps existing CDMs alleviate the oversmoothing issue but also significantly enhances the models' prediction and interpretability performance. Moreover, the effectiveness of ORCDF is validated in the downstream task of computerized adaptive testing.
 
-**Paper:** [ORCDF: An Oversmoothing-Resistant Cognitive Diagnosis Framework for Student Learning in Online Education Systems](https://arxiv.org/abs/2407.17476) · KDD 2024. See the linked paper for the original abstract.
+**Paper:** [ORCDF: An Oversmoothing-Resistant Cognitive Diagnosis Framework for Student Learning in Online Education Systems](https://arxiv.org/abs/2407.17476) · KDD 2024.
 
 ## Method diagram
 
 {{< method-diagram >}}
+
+## Citation
+
+```bibtex
+@inproceedings{qian2024orcdf,
+  title={ORCDF: An oversmoothing-resistant cognitive diagnosis framework for student learning in online education systems},
+  author={Qian, Hong and Liu, Shuo and Li, Mingjia and Li, Bingdong and Liu, Zhi and Zhou, Aimin},
+  booktitle={Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining},
+  pages={2455--2466},
+  year={2024}
+}
+```

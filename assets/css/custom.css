@@ -168,6 +168,11 @@
   color: var(--cd-text);
 }
 .cd-stat__label { font-size: 0.85rem; color: var(--cd-muted); }
+.cd-stat--link { transition: background-color 0.15s; }
+.cd-stat--link .cd-stat__value { justify-self: center; align-self: center; width: fit-content; color: transparent; }
+.cd-stat--link:hover { background: var(--cd-accent-bg); }
+.cd-stat--link:hover .cd-stat__label { color: var(--cd-accent); }
+.cd-stat--link:focus-visible { outline: 2px solid var(--cd-kc); outline-offset: -2px; }
 
 /* ---------- feature cards ---------- */
 .cd-features {
@@ -240,16 +245,22 @@
 }
 .cd-model:hover { transform: translateY(-3px); box-shadow: var(--cd-shadow-hover); border-color: rgb(var(--color-primary-300)); }
 .cd-model__media {
+  position: relative;
   display: grid;
   place-items: center;
   aspect-ratio: 16 / 10;
+  overflow: hidden;
   padding: 0.9rem;
   background: #fff;
   border-bottom: 1px solid var(--cd-border);
 }
+/* The image is taken out of flow so its intrinsic size (e.g. a small, near-square diagram) can never stretch the 16:10 box. */
 .cd-model__media img {
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  inset: 0.9rem;
+  width: calc(100% - 1.8rem);
+  height: calc(100% - 1.8rem);
+  max-width: none;
   margin: 0 !important;
   object-fit: contain;
   transition: transform 0.3s;
@@ -422,8 +433,8 @@
 .cd-legend { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-left: auto; font-size: 0.8rem; color: var(--cd-muted); }
 .cd-legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
 .cd-key {
-  display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 4px;
-  font-size: 10px; font-style: normal; font-weight: 800; color: #fff;
+  display: inline-grid; place-items: center; flex: none; width: 16px; height: 16px; border-radius: 4px;
+  font-size: 10px; line-height: 1; font-style: normal; font-weight: 800; color: #fff; overflow: hidden;
 }
 .cd-key--ok { background: var(--cd-ok); }
 .cd-key--bad { background: var(--cd-bad); }
@@ -441,7 +452,7 @@
 }
 .cd-m__corner { font-size: 0.7rem; color: var(--cd-muted); padding-right: 0.5rem; }
 .cd-m__res {
-  height: var(--cell); border-radius: 4px; font-size: 12px; font-weight: 800; color: #fff;
+  height: var(--cell); border-radius: 4px; font-size: 12px; line-height: 1; font-weight: 800; color: #fff;
   transition: transform 0.12s, box-shadow 0.12s;
 }
 .cd-m__res.is-ok { background: var(--cd-ok); }
@@ -478,6 +489,39 @@
 .cd-tip__text { margin-top: 0.2rem; padding-top: 0.35rem; border-top: 1px solid var(--cd-border); color: var(--cd-text); }
 .cd-tip__kcs { margin: 0.25rem 0 0; padding-left: 1rem; color: var(--cd-muted); }
 .cd-notes { max-width: 52rem; }
+
+/* ---------- citation cards (```bibtex blocks) ---------- */
+.cd-bib {
+  margin: 1.25rem 0 0; overflow: hidden;
+  border: 1px solid var(--cd-border); border-radius: 0.9rem; background: var(--cd-surface); box-shadow: var(--cd-shadow);
+}
+.cd-bib__head {
+  display: flex; align-items: center; gap: 0.6rem; padding: 0.55rem 0.6rem 0.55rem 1rem;
+  border-bottom: 1px solid var(--cd-border); background: rgb(var(--color-neutral-50));
+}
+.dark .cd-bib__head { background: rgb(var(--color-neutral-900) / 0.5); }
+.cd-bib__label { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cd-accent); }
+.cd-bib__id { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.78rem; color: var(--cd-muted); }
+.cd-bib__copy {
+  display: inline-flex; align-items: center; gap: 0.35rem; margin-left: auto; padding: 0.3rem 0.7rem;
+  border: 1px solid var(--cd-border); border-radius: 999px; background: var(--cd-surface);
+  font-size: 0.78rem; font-weight: 600; color: var(--cd-text); transition: border-color 0.15s, color 0.15s, background-color 0.15s;
+}
+.cd-bib__copy:hover { border-color: var(--cd-accent); color: var(--cd-accent); }
+.cd-bib__copy:focus-visible { outline: 2px solid var(--cd-kc); outline-offset: 2px; }
+.cd-bib__copy svg { width: 0.85rem; height: 0.85rem; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.cd-bib__copy.is-done { border-color: var(--cd-ok); color: var(--cd-ok); }
+.cd-bib__body {
+  margin: 0; padding: 1rem 1.1rem 1.1rem; white-space: pre-wrap; overflow-wrap: anywhere;
+  font-size: 0.8rem; line-height: 1.7; color: var(--cd-text); background: transparent;
+}
+.cd-bib__body code { font: inherit; color: inherit; background: none; padding: 0; }
+/* hanging indent: wrapped continuation lines sit under the value, not at the left edge */
+.cd-bib__line { display: block; padding-left: 4ch; text-indent: -4ch; }
+.cd-bib__type { font-weight: 700; color: var(--cd-accent); }
+.cd-bib__key { font-weight: 700; color: var(--cd-text); }
+.cd-bib__field { color: #be185d; }
+.dark .cd-bib__field { color: #f9a8d4; }
 
 /* ---------- leaderboard page ---------- */
 .cd-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
@@ -552,7 +596,8 @@ a.cd-lb__name:hover { color: var(--cd-accent); text-decoration: underline; text-
 @media (max-width: 767px) {
   .cd-stat { padding: 1.1rem 0.25rem; }
   .cd-stat__value { font-size: 1.2rem; white-space: nowrap; }
-  .cd-stat__label { font-size: 0.75rem; }
+  .cd-stat--link .cd-stat__value { white-space: normal; line-height: 1.15; }
+  .cd-stat__label { font-size: 0.75rem; line-height: 1.35; }
   .cd-ds__nums--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cd-legend { margin-left: 0; }
   .cd-explorer__panel { padding: 1rem; }

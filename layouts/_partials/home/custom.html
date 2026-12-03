@@ -1,12 +1,9 @@
 {{- $models := where (where site.RegularPages "Section" "news") "Params.venue" "ne" nil -}}
-{{- $years := slice -}}
 {{- $venues := slice -}}
 {{- range $models -}}
   {{- $parts := split .Params.venue " " -}}
-  {{- $years = $years | append (int (index $parts (sub (len $parts) 1))) -}}
   {{- $venues = $venues | append (delimit (first (sub (len $parts) 1) $parts) " ") -}}
 {{- end -}}
-{{- $years = sort $years -}}
 {{- $github := "" -}}
 {{- range site.Menus.main }}{{ if eq .Name "GitHub" }}{{ $github = .URL }}{{ end }}{{ end -}}
 {{- $hero := .Params.hero -}}
@@ -33,9 +30,14 @@
 
 {{- if $models }}
   <section class="cd-stats" aria-label="Project at a glance">
-    <div class="cd-stat"><span class="cd-stat__value">{{ len $models }}</span><span class="cd-stat__label">models covered</span></div>
+    <div class="cd-stat"><span class="cd-stat__value">{{ len hugo.Data.leaderboard.models }}</span><span class="cd-stat__label">models benchmarked</span></div>
     <div class="cd-stat"><span class="cd-stat__value">{{ len (uniq $venues) }}</span><span class="cd-stat__label">publication venues</span></div>
-    <div class="cd-stat"><span class="cd-stat__value">{{ index $years 0 }}&ndash;{{ index $years (sub (len $years) 1) }}</span><span class="cd-stat__label">research span</span></div>
+    {{- with site.GetPage "news/pycd-neurips2026" }}
+      <a class="cd-stat cd-stat--link" href="{{ .RelPermalink }}">
+        <span class="cd-stat__value cd-gradient-text">NeurIPS 2026</span>
+        <span class="cd-stat__label">pyCD paper <span aria-hidden="true">&rarr;</span></span>
+      </a>
+    {{- end }}
   </section>
 {{- end }}
 

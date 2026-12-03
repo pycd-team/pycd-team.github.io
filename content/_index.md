@@ -9,7 +9,7 @@ features:
     icon: models
     link: /models/
     cta: Browse the model guide
-    text: Neural, graph-based, and interpretable diagnosis models, each with a paper summary and method diagram.
+    text: Neural, graph-based, and interpretable diagnosis models, each with its abstract, method diagram, and citation.
   - title: Datasets
     icon: datasets
     link: /datasets/

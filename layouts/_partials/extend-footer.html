@@ -1,0 +1,5 @@
+{{- /* Copy buttons for BibTeX citation cards (layouts/_markup/render-codeblock-bibtex.html). */ -}}
+{{- if and .IsPage (strings.Contains .Content "cd-bib__copy") }}
+  {{- $js := resources.Get "js/cite.js" | resources.Minify | resources.Fingerprint "sha256" }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- end }}

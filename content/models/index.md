@@ -1,5 +1,6 @@
 ---
 title: Models
+description: "Cognitive diagnosis models in pyCD, from NeuralCDM to RMCD, each with the original abstract, method diagram and BibTeX."
 ---
 
 Cognitive diagnosis models differ in how they represent learner mastery, connect exercises to concepts, and use those representations to predict responses.

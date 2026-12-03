@@ -1,6 +1,7 @@
 ---
 title: Datasets
 lead: Ten cognitive diagnosis datasets — seven classic benchmarks and three MathCD subsets with full semantic text. Counts are after preprocessing unless marked Original.
+description: "Ten cognitive diagnosis datasets compared side by side: scale, recorded fields, and real learner samples from the classic benchmarks and MathCD."
 ---
 
 ## Sources
