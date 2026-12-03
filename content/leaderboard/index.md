@@ -1,7 +1,6 @@
 ---
 title: Leaderboard
 lead: Twelve cognitive diagnosis models on seven datasets, trained and evaluated under one protocol. Each cell is a 5-fold mean; hover or tap it for the standard deviation and per-dataset rank.
-source: Source · pyCD benchmark, NeurIPS 2026 (appendix full-result tables)
 description: "AUC, ACC, RMSE and DOA for twelve cognitive diagnosis models on seven datasets, trained and evaluated under the pyCD protocol."
 ---
 

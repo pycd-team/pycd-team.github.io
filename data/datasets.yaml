@@ -69,6 +69,7 @@ list:
     original: {interactions: 10720, students: 536, exercises: 20, kcs: 8, avg_kcs: 2.80}
     correct_rate: 53.40
     features: [multi_kc, kc_text]
+    link: http://staff.ustc.edu.cn/~qiliuql/data/math2015.rar
     sample_note: Each learner's full response vector over all 20 items.
 
   - key: math1
@@ -79,6 +80,7 @@ list:
     original: {interactions: 63135, students: 4209, exercises: 15, kcs: 11, avg_kcs: 3.20}
     correct_rate: 55.20
     features: [multi_kc, kc_text]
+    link: http://staff.ustc.edu.cn/~qiliuql/data/math2015.rar
     sample_note: Each learner's full response vector over the 15 objective items.
 
   - key: math2
@@ -89,6 +91,7 @@ list:
     original: {interactions: 62576, students: 3911, exercises: 16, kcs: 16, avg_kcs: 3.25}
     correct_rate: 48.80
     features: [multi_kc, kc_text]
+    link: http://staff.ustc.edu.cn/~qiliuql/data/math2015.rar
     sample_note: Each learner's full response vector over the 16 objective items.
 
   - key: assist09
@@ -99,6 +102,7 @@ list:
     original: {interactions: 346860, students: 4217, exercises: 26688, kcs: 123, avg_kcs: 1.20}
     correct_rate: 65.80
     features: [multi_kc, timestamp, kc_text]
+    link: https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data
     sample_note: The learner's first main-problem attempts (scaffolding excluded), in log order.
 
   - key: assist12
@@ -109,6 +113,7 @@ list:
     original: {interactions: 6123270, students: 46674, exercises: 179999, kcs: 265, avg_kcs: 1.00}
     correct_rate: 69.70
     features: [timestamp, exercise_type, kc_text]
+    link: https://sites.google.com/site/assistmentsdata/datasets/2012-13-school-data-with-affect
     sample_note: The learner's first main-problem attempts (scaffolding excluded), in time order.
 
   - key: junyi
@@ -119,5 +124,6 @@ list:
     original: {interactions: 25925922, students: 247606, exercises: 27613, kcs: 41, avg_kcs: 1.00}
     correct_rate: 76.60
     features: [timestamp, difficulty, kc_text]
+    link: https://www.kaggle.com/datasets/junyiacademy/learning-activity-public-dataset-by-junyi-academy
     sample_note: The learner's first attempts, in time order. The raw log has no concept table, so rows show exercises.
     rows_label: Exercises
