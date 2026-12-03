@@ -61,7 +61,7 @@
         <p class="cd-eyebrow">Model zoo</p>
         <h2 class="cd-section__title">Latest cognitive diagnosis models</h2>
       </div>
-      <a class="cd-link" href="{{ "models/" | relLangURL }}">View all {{ len $models }} models <span aria-hidden="true">&rarr;</span></a>
+      <a class="cd-link" href="{{ "models/" | relLangURL }}">View all models <span aria-hidden="true">&rarr;</span></a>
     </div>
     <div class="cd-model-grid">
       {{- range first 6 $models.ByWeight }}{{ partial "model-card.html" . }}{{ end }}
