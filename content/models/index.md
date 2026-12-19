@@ -15,6 +15,7 @@ Cognitive diagnosis models differ in how they represent learner mastery, connect
 | [DisenGCD](/news/disengcd/) | NeurIPS 2024 | Disentangled graph learning |
 | [KAN2CD](/news/kan2cd/) | IJCAI 2025 | Interpretability with Kolmogorov–Arnold networks |
 | [RMCD](/news/rmcd/) | IJCAI 2026 | Relation-aware graphs and mixture-of-experts |
+| [H2CD](/news/h2cd/) | CAAI Transactions on Intelligence Technology 2026 | Step-level knowledge components and heterogeneous hypergraphs |
 | [SACD](/news/sacd/) | SIGIR 2026 | LLM-based analysis of misconceptions in answer choices |
 
 This is a reading guide, not a compatibility matrix. Implementation status and training commands should be checked against a project release.
