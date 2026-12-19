@@ -4,26 +4,36 @@ theme = "congo"
 locale = "en"
 defaultContentLanguage = "en"
 enableRobotsTXT = true
+copyright = "© 2026 pyCD team"
 
 [params]
   colorScheme = "sapphire"
   enableSearch = true
   mainSections = ["news"]
-  description = "A project hub for cognitive diagnosis in education."
+  description = "A Python library for cognitive diagnosis models in education."
+  enableCodeCopy = true
+
+[params.header]
+  layout = "hybrid"
+  logo = "img/logo-light.png"
+  logoDark = "img/logo-dark.png"
+  showTitle = false
 
 [params.homepage]
-  layout = "page"
+  layout = "custom"
   showRecent = true
   recentLimit = 9
 
 [params.article]
   showAuthor = false
+  showTableOfContents = true
   showDate = false
   showPagination = false
+  showReadingTime = false
 
 [params.list]
   showSummary = true
-  showDate = false
+  showDate = true
   groupByYear = false
 
 [taxonomies]
@@ -54,7 +64,7 @@ enableRobotsTXT = true
 
 [[menus.main]]
   name = "GitHub"
-  url = "https://github.com/pycd-team/pycd-team.github.io"
+  url = "https://github.com/pycd-team/pycd-toolkit"
   weight = 50
   [menus.main.params]
     icon = "github"

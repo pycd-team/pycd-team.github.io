@@ -1,0 +1,19 @@
+{{- /* Citation card for ```bibtex blocks: a header with the entry key and a copy button, then the entry.
+       Light syntax colouring is applied to the escaped text; the raw entry is what gets copied. */ -}}
+{{- $raw := trim .Inner "\n" -}}
+{{- $key := replaceRE `(?s)^\s*@\w+\{([^,]+),.*$` "$1" $raw -}}
+{{- $html := htmlEscape $raw -}}
+{{- $html = replaceRE `^@(\w+)\{([^,]+),` `<span class="cd-bib__type">@$1</span>{<span class="cd-bib__key">$2</span>,` $html -}}
+{{- $html = replaceRE `(?m)^(\s*)([A-Za-z]+)(\s*)=` `$1<span class="cd-bib__field">$2</span>$3=` $html -}}
+<figure class="cd-bib not-prose">
+  <figcaption class="cd-bib__head">
+    <span class="cd-bib__label">BibTeX</span>
+    <code class="cd-bib__id">{{ $key }}</code>
+    <button type="button" class="cd-bib__copy" aria-label="Copy BibTeX for {{ $key }}">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" /><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5" /></svg>
+      <span class="cd-bib__copytext">Copy</span>
+    </button>
+  </figcaption>
+  <pre class="cd-bib__body"><code>{{ range split $html "\n" }}<span class="cd-bib__line">{{ . | safeHTML }}</span>{{ end }}</code></pre>
+  <textarea class="cd-bib__raw" hidden aria-hidden="true" tabindex="-1">{{ $raw }}</textarea>
+</figure>

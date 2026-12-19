@@ -1,0 +1,7 @@
+{{- /* Grid of all model notes, newest first. Optional: limit="6". */ -}}
+{{- $models := where (where site.RegularPages "Section" "news") "Params.venue" "ne" nil -}}
+{{- $limit := int (.Get "limit" | default 0) -}}
+{{- if gt $limit 0 }}{{ $models = first $limit $models.ByWeight }}{{ else }}{{ $models = $models.ByWeight }}{{ end -}}
+<div class="cd-model-grid not-prose">
+  {{- range $models }}{{ partial "model-card.html" . }}{{ end }}
+</div>
