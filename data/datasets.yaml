@@ -17,17 +17,6 @@ features:
   - {key: response_text, label: Response text}
 
 list:
-  - key: xes3g5m
-    name: XES3G5M
-    family: Classic
-    summary: Third-grade mathematics from TAL Education's online platform, with exercise text and concept routes.
-    stats: {interactions: 5308823, students: 18066, exercises: 7652, kcs: 865, avg_kcs: 1.16}
-    original: {interactions: 5549635, students: 18066, exercises: 7652, kcs: 865, avg_kcs: 1.16}
-    correct_rate: 79.42
-    features: [multi_kc, timestamp, exercise_type, exercise_text, kc_text, answer_text]
-    link: https://github.com/ai4ed/XES3G5M
-    sample_note: Attempts on the learner's four most-practised concepts. Concept names are stored as IDs in the release.
-
   - key: grade3
     name: Grade3
     family: MathCD
@@ -127,3 +116,14 @@ list:
     link: https://www.kaggle.com/datasets/junyiacademy/learning-activity-public-dataset-by-junyi-academy
     sample_note: The learner's first attempts, in time order. The raw log has no concept table, so rows show exercises.
     rows_label: Exercises
+
+  - key: xes3g5m
+    name: XES3G5M
+    family: Classic
+    summary: Third-grade mathematics from TAL Education's online platform, with exercise text and concept routes.
+    stats: {interactions: 5308823, students: 18066, exercises: 7652, kcs: 865, avg_kcs: 1.16}
+    original: {interactions: 5549635, students: 18066, exercises: 7652, kcs: 865, avg_kcs: 1.16}
+    correct_rate: 79.42
+    features: [multi_kc, timestamp, exercise_type, exercise_text, kc_text, answer_text]
+    link: https://github.com/ai4ed/XES3G5M
+    sample_note: Attempts on the learner's four most-practised concepts. Concept names are stored as IDs in the release.
