@@ -61,17 +61,6 @@ list:
     link: https://github.com/ai4ed/MathCD
     sample_note: The learner's first attempts, in time order, with exercise text in the tooltip.
 
-  - key: frcsub
-    name: FrcSub
-    family: Classic
-    summary: Middle-school learners answering 20 fraction-subtraction items, each tagged with the skills it needs.
-    stats: {interactions: 10720, students: 536, exercises: 20, kcs: 8, avg_kcs: 2.80}
-    original: {interactions: 10720, students: 536, exercises: 20, kcs: 8, avg_kcs: 2.80}
-    correct_rate: 53.40
-    features: [multi_kc, kc_text]
-    link: http://staff.ustc.edu.cn/~qiliuql/data/math2015.rar
-    sample_note: Each learner's full response vector over all 20 items.
-
   - key: math1
     name: Math1
     family: Classic
@@ -93,6 +82,17 @@ list:
     features: [multi_kc, kc_text]
     link: http://staff.ustc.edu.cn/~qiliuql/data/math2015.rar
     sample_note: Each learner's full response vector over the 16 objective items.
+
+  - key: frcsub
+    name: FrcSub
+    family: Classic
+    summary: Middle-school learners answering 20 fraction-subtraction items, each tagged with the skills it needs.
+    stats: {interactions: 10720, students: 536, exercises: 20, kcs: 8, avg_kcs: 2.80}
+    original: {interactions: 10720, students: 536, exercises: 20, kcs: 8, avg_kcs: 2.80}
+    correct_rate: 53.40
+    features: [multi_kc, kc_text]
+    link: http://staff.ustc.edu.cn/~qiliuql/data/math2015.rar
+    sample_note: Each learner's full response vector over all 20 items.
 
   - key: assist09
     name: ASSIST09

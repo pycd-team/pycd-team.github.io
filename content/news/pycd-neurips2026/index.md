@@ -22,7 +22,7 @@ Cognitive diagnosis models are usually compared by response-prediction AUC, with
 ## Main findings
 
 - **Prediction gaps shrink under a shared protocol.** On average, the best non-IRT model on each dataset beats IRT by only 0.017 AUC, while removing early stopping alone moves individual results by up to 0.13.
-- **AUC and DOA rank models differently.** On 5 of the 6 datasets other than XES3G5M, the model with the best AUC is outside the DOA top three; the per-dataset Spearman correlation between the two rankings ranges from −0.32 to 0.19.
+- **AUC and DOA rank models differently.** On 5 of the 6 datasets other than XES3G5M, the model with the best AUC is outside the DOA top three; the per-dataset Spearman correlation between the two rankings ranges from −0.30 to 0.30.
 - **Learned difficulty parameters align weakly with human ratings.** On Junyi, zero-shot LLMs given only exercise titles track human difficulty ratings more closely (ρ ≈ 0.58) than the models' learned difficulty parameters (0.17–0.21).
 
 The takeaway: evaluate concept-level outputs alongside prediction. The full results are on the [Leaderboard](/leaderboard/), and the datasets are described on the [Datasets](/datasets/) page.
