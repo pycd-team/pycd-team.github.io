@@ -8,7 +8,7 @@ description: "AUC, ACC, RMSE and DOA for twelve cognitive diagnosis models on se
 
 AUC, ACC and RMSE score how well a model predicts held-out responses; higher AUC and ACC and lower RMSE are better. DOA scores the diagnosis itself: whether learners with higher estimated mastery of a concept also answer its exercises better. IRT has no DOA because it estimates a single ability score.
 
-Prediction and diagnosis do not agree. Under protocol control the prediction scores are compressed, with the neural and graph-based models within 0.009–0.043 AUC of each other on six datasets and 0.053 on XES3G5M, while AUC rank and DOA rank are largely unrelated. Switch to DOA and compare its Avg rank with the AUC rank beside it before choosing a model.
+Prediction and diagnosis do not agree. Under protocol control the prediction scores are compressed, with the neural and graph-based models within 0.009–0.043 AUC of each other on six datasets and 0.053 on XES3G5M, while AUC rank and DOA rank are largely unrelated. Compare a model's AUC with its DOA before choosing it.
 
 ## Protocol
 

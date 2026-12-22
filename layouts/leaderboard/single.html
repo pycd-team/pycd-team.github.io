@@ -1,4 +1,4 @@
-{{- /* Leaderboard page: sortable results table built from data/leaderboard.json
+{{- /* Leaderboard page: results table, grouped by model family, built from data/leaderboard.json
        (the full-result tables in the pyCD paper appendix, see tools/extract_leaderboard.py). */ -}}
 {{ define "main" }}
   {{- $lb := hugo.Data.leaderboard -}}
@@ -49,7 +49,6 @@
     <div class="cd-lb__wrap">
       <table class="cd-lb" id="cd-lb-table">
         <thead><tr id="cd-lb-head"></tr></thead>
-        <tbody id="cd-lb-body"></tbody>
       </table>
     </div>
     <p class="cd-lb__empty" id="cd-lb-empty" hidden>No model matches this filter.</p>

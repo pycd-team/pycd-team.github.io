@@ -29,7 +29,7 @@ features:
     icon: leaderboard
     link: /leaderboard/
     cta: View the results
-    text: Twelve models on seven datasets under one protocol, ranked by prediction and by diagnosis.
+    text: Twelve models on seven datasets under one protocol, scored on both prediction and diagnosis.
 ---
 
 Cognitive diagnosis asks what a learner likely knows, not just how many questions they answered correctly. pyCD is a Python library for cognitive diagnosis models, which use learner responses to estimate mastery of underlying concepts.
