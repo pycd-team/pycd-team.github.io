@@ -13,7 +13,7 @@ pillars:
     text: Shared splits, tuning and early stopping, with prediction and diagnosis scored side by side.
   - title: Keep Updating
     icon: updating
-    text: New models and datasets join as they are published, from NeuralCDM (2020) to RMCD (2026).
+    text: New models and datasets join as they are published, from NeuralCDM (2020) to CSCD (2027).
 features:
   - title: Models
     icon: models
